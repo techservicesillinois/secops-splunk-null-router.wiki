@@ -1,1 +1,1 @@
-Welcome to the secops-splunk-null-router wiki!
+Welcome to the splunk-null-router wiki!
